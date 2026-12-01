@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "099c06c3_9062ec87",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38908
+      },
+      "writtenOn": "2026-12-01T14:47:46Z",
+      "side": 1,
+      "message": "Hi Michael, could you point me to the Motorola-authenticated OTA for marvel_g A171WEH.20, or confirm from your original extraction that system/framework/WfdCommon.jar was 109,917 bytes with SHA-256 ebb1277716d2cd73af72f67f16314b3331d02185f613be6f1888ccb78fd4db31? I reproduced both SHA-1 values from this change and am trying to verify the original source. No need to share the JAR itself. Thank you!",
+      "revId": "987cad7985a3f8a0142af8f264a3f0d75ecf43c2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
